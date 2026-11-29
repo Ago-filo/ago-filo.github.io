@@ -1,12 +1,13 @@
 /* Hallmark · editoriale · rosa caldo · ritratto a fianco e dittico fotografico. */
 :root {
-  --color-peach: #eb6e4a;
-  --color-forest: #19241f;
-  --color-body: #29231f;
-  --color-muted: #342820;
-  --color-rose-ink: #402016;
-  --color-line: #8b5946;
+  --color-peach: #b45c43;
+  --color-forest: #ffffff;
+  --color-body: #ffffff;
+  --color-muted: #ffffff;
+  --color-rose-ink: #ffffff;
+  --color-line: #ffffff80;
   --color-photo: #282e27;
+  --color-button-hover: #783c2c;
   --font-display: Georgia, 'Times New Roman', serif;
   --space-sm: 8px;
   --space-md: 16px;
@@ -252,8 +253,8 @@ html, body { overflow-x: clip; }
   font-size: 16px;
   font-weight: 600;
 }
-.cover-actions button:hover { background: var(--color-rose-ink); }
-.cover-actions button:active { background: var(--color-forest); }
+.cover-actions button:hover { background: var(--color-button-hover); }
+.cover-actions button:active { background: var(--color-button-hover); }
 .download-dialog {
   color-scheme: light;
   width: min(1120px, calc(100% - 32px));
@@ -269,7 +270,7 @@ html, body { overflow-x: clip; }
 .download-dialog h2 { font: 400 clamp(32px, 4vw, 48px)/1.1 var(--font-display); margin: 0; }
 .download-dialog form { margin: 0; }
 .download-dialog button { padding: 12px; border: 1px solid var(--color-line); background: transparent; color: inherit; cursor: pointer; }
-.download-dialog button:hover { background: var(--color-photo-ink); }
+.download-dialog button:hover { background: var(--color-button-hover); }
 .download-dialog :focus-visible { outline: 2px solid var(--color-rose-ink); outline-offset: 4px; }
 .download-dialog .document-downloads a { color: var(--color-forest); text-decoration: none; font-weight: 600; }
 .download-dialog small { display: block; margin-top: 8px; font-weight: 400; }
