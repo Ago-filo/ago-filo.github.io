@@ -1,13 +1,13 @@
 /* Hallmark · editoriale · rosa caldo · ritratto a fianco e dittico fotografico. */
 :root {
-  --color-peach: #d4e85b;
-  --color-forest: #25301d;
-  --color-body: #25301d;
-  --color-muted: #39462c;
-  --color-rose-ink: #25301d;
-  --color-line: #53653680;
+  --color-peach: #d2aa3f;
+  --color-forest: #2e281b;
+  --color-body: #2e281b;
+  --color-muted: #443b27;
+  --color-rose-ink: #2e281b;
+  --color-line: #65522280;
   --color-photo: #282e27;
-  --color-button-hover: #364725;
+  --color-button-hover: #58451c;
   --font-display: Georgia, 'Times New Roman', serif;
   --space-sm: 8px;
   --space-md: 16px;
