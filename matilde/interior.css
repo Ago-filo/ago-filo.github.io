@@ -1,6 +1,6 @@
 /* Hallmark · editoriale · rosa caldo · ritratto a fianco e dittico fotografico. */
 :root {
-  --color-peach: #d8b5a6;
+  --color-peach: #c9977b;
   --color-forest: #19241f;
   --color-body: #36352d;
   --color-muted: #544a43;
@@ -192,6 +192,53 @@ html, body { overflow-x: clip; }
 .full-photo-page .signature h1 { overflow-wrap: anywhere; }
 .hero.download-cover .photograph { object-position: 50% 24%; }
 .hero.contact-cover .photograph { object-position: 50% 0%; }
+.about-cover {
+  height: 100vh;
+  height: 100svh;
+  min-height: 0;
+}
+.about-cover-page .about-cover .navigation {
+  position: absolute;
+  border: 0;
+  color: var(--color-photo-ink);
+  background: linear-gradient(var(--color-photo-shade), transparent);
+}
+.about-cover-page .about-cover {
+  --accent: #d8b5a6;
+  color: var(--color-photo-ink);
+}
+.hero.about-cover .photograph { object-position: 50% 0%; }
+.biography-scroll {
+  position: absolute;
+  left: 7.5%;
+  bottom: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  color: var(--color-photo-ink);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+.biography-scroll:hover { text-decoration: underline; }
+.biography-content {
+  max-width: 900px;
+  padding: clamp(40px, 6vw, 88px) var(--page-gutter);
+  margin-inline: auto;
+  scroll-margin-top: 24px;
+}
+.biography-content h2 {
+  font: 400 clamp(36px, 4vw, 56px)/1.1 var(--font-display);
+  margin: 0 0 32px;
+}
+.about-cover-page .biography { max-width: none; }
+.about-cover-page .biography p:last-child { margin-bottom: 0; }
+@media (max-height: 480px) {
+  .about-cover .navigation { padding-block: 16px; }
+  .about-cover .signature { bottom: 80px; }
+  .about-cover .signature h1 { font-size: 44px; }
+  .biography-scroll { bottom: 24px; }
+}
 .cover-actions { display: flex; align-items: center; gap: 16px; margin-top: 32px; }
 .cover-actions button {
   display: flex;
