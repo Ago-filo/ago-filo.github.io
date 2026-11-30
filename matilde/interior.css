@@ -1,6 +1,6 @@
 /* Hallmark · editoriale · rosa caldo · ritratto a fianco e dittico fotografico. */
 :root {
-  --color-peach: #ffffff;
+  --color-peach: #e7c8bf;
   --color-forest: #2e281b;
   --color-body: #2e281b;
   --color-muted: #443b27;
@@ -399,3 +399,20 @@ html, body { overflow-x: clip; }
   .farewell-photo img { height: auto; aspect-ratio: 4/5; object-position: top; }
   .contact-heading { margin-bottom: var(--space-xl); }
 }
+
+/* Rosa cipria sfumato e contatti. */
+body.split-page, body.projects, .download-dialog { background: radial-gradient(ellipse at 12% 0%, #f7e9e4 0%, transparent 55%), linear-gradient(135deg, #eed7d0, #e2bdb3); }
+.contact-page > main { min-height: 100vh; }
+.contact-page .contact-cover { height: 72svh; min-height: 420px; color: var(--color-photo-ink); }
+.contact-page .contact-cover .navigation { position: absolute; border: 0; background: linear-gradient(#0007, transparent); color: var(--color-photo-ink); }
+.contact-page .contact-cover { --accent: #d8b5a6; }
+.contact-page .contact-cover .signature { bottom: 12%; }
+.contact-form { display: grid; gap: 18px; max-width: 720px; }
+.contact-form label { display: grid; gap: 8px; font-size: 14px; font-weight: 600; }
+.contact-form input, .contact-form textarea { width: 100%; padding: 14px; border: 1px solid var(--color-line); background: #ffffff80; color: var(--color-body); font: inherit; border-radius: 0; }
+.contact-form textarea { resize: vertical; }
+.contact-form button { justify-self: start; padding: 14px 24px; border: 1px solid var(--color-line); background: var(--color-forest); color: white; }
+.contact-form button:disabled { opacity: .55; cursor: not-allowed; }
+.contact-form h2 { font: 400 36px Georgia,serif; margin: 0; }
+.contact-form p { margin: 0; line-height: 1.6; }
+.contact-page .farewell-content { max-width: 1000px; }
