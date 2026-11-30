@@ -416,3 +416,27 @@ body.split-page, body.projects, .download-dialog { background: radial-gradient(e
 .contact-form h2 { font: 400 36px Georgia,serif; margin: 0; }
 .contact-form p { margin: 0; line-height: 1.6; }
 .contact-page .farewell-content { max-width: 1000px; }
+
+/* Contact: copertina a schermo intero e modulo editoriale. */
+.contact-page .contact-cover { height:100vh; height:100svh; min-height:0; --icon-cutout:#282e27; }
+.contact-page .contact-cover .signature { bottom:clamp(120px,19vh,200px); }
+.contact-cover-actions { position:absolute; left:7.5%; right:7.5%; bottom:max(32px,env(safe-area-inset-bottom)); display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.contact-cover-actions .social-icon { border-color:#ffffff80; }
+.contact-scroll { display:inline-flex; align-items:center; gap:12px; color:inherit; text-decoration:none; font-size:13px; letter-spacing:.06em; }
+.contact-scroll span { display:grid; place-items:center; width:42px; height:42px; border:1px solid #ffffff80; border-radius:50%; font-size:20px; }
+.contact-scroll:hover { text-decoration:underline; }
+.contact-page .contact-letter { display:grid; grid-template-columns:minmax(0, .8fr) minmax(0, 1.2fr); gap:clamp(30px,7vw,100px); max-width:1200px; padding-block:clamp(56px,10vw,130px); scroll-margin-top:20px; }
+.contact-letter .contact-heading { margin:0; }
+.contact-letter .contact-kicker { font-size:10px; letter-spacing:.2em; margin:0 0 22px; }
+.contact-letter h2 { font:400 clamp(48px,7vw,82px)/1 Georgia,serif; margin:0 0 24px; }
+.contact-letter .contact-heading>p:last-child { font:400 19px/1.65 Georgia,serif; }
+.contact-letter .contact-form { background:#ffffff55; padding:clamp(22px,4vw,48px); border:1px solid #ffffff90; gap:26px; }
+.contact-fields { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.contact-letter .contact-form label { min-width:0; font-size:11px; text-transform:uppercase; letter-spacing:.12em; }
+.contact-letter .contact-form input,.contact-letter .contact-form textarea { background:transparent; border:0; border-bottom:1px solid var(--color-line); padding:12px 0; font-size:16px; font-weight:400; letter-spacing:normal; }
+.contact-letter .contact-form button { display:flex; gap:30px; align-items:center; border-radius:40px; }
+.contact-letter .contact-note { font-size:12px; color:var(--color-muted); }
+@media(max-width:800px){ .contact-page .contact-letter { grid-template-columns:1fr; } }
+@media(max-width:480px){ .contact-fields { grid-template-columns:1fr; } .contact-cover-actions { left:7%;right:7%; } .contact-scroll { gap:6px; } }
+@media(max-height:480px){ .contact-page .contact-cover .signature { bottom:85px; } .contact-cover-actions { bottom:12px; } }
+@media(prefers-reduced-motion:no-preference){ html:has(.contact-page) { scroll-behavior:smooth; } }
