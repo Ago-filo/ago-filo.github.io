@@ -440,3 +440,10 @@ body.split-page, body.projects, .download-dialog { background: radial-gradient(e
 @media(max-width:480px){ .contact-fields { grid-template-columns:1fr; } .contact-cover-actions { left:7%;right:7%; } .contact-scroll { gap:6px; } }
 @media(max-height:480px){ .contact-page .contact-cover .signature { bottom:85px; } .contact-cover-actions { bottom:12px; } }
 @media(prefers-reduced-motion:no-preference){ html:has(.contact-page) { scroll-behavior:smooth; } }
+
+/* Palette rosa condivisa da tutte le pagine e finestre Download. */
+:root { --rose-background: radial-gradient(ellipse at 12% 0%, #f7e9e4 0%, transparent 55%), linear-gradient(135deg, #eed7d0, #e2bdb3); }
+html { background: #e7c8bf; }
+body, body.split-page, body.projects, dialog.download-dialog { background: var(--rose-background); }
+body.projects .composition, body.projects .content, body.projects .project-section, body.projects .footer, .biography-content, .download-dialog .photo-group, .download-dialog .folder-content { background: transparent; }
+body.projects .projects-collage, body.projects .projects-hero, body > .hero, .about-cover, .contact-page .contact-cover { background: #e7c8bf; }
