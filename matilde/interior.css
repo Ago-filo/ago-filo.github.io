@@ -455,6 +455,6 @@ body, body *:not(svg):not(svg *) { font-family: Helvetica, Arial, sans-serif !im
 
 /* Gerarchia tipografica Helvetica: testo regolare, titoli più marcati. */
 body, body p, body li, body input, body textarea, body label { font-weight: 400 !important; }
-body h1, body h2, body h3, body h4, body h5, body h6 { font-weight: 700 !important; }
+body h1, body h2, body h3, body h4, body h5, body h6 { font-weight: 500 !important; }
 body nav a, body button { font-weight: 400 !important; }
 body strong, body b { font-weight: 700 !important; }
