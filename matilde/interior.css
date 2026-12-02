@@ -447,3 +447,8 @@ html { background: #e7c8bf; }
 body, body.split-page, body.projects, dialog.download-dialog { background: var(--rose-background); }
 body.projects .composition, body.projects .content, body.projects .project-section, body.projects .footer, .biography-content, .download-dialog .photo-group, .download-dialog .folder-content { background: transparent; }
 body.projects .projects-collage, body.projects .projects-hero, body > .hero, .about-cover, .contact-page .contact-cover { background: #e7c8bf; }
+
+/* Helvetica su tutto il sito; testi editoriali giustificati. */
+:root { --font-display: Helvetica, Arial, sans-serif; }
+body, body *:not(svg):not(svg *) { font-family: Helvetica, Arial, sans-serif !important; }
+.biography p, .projects .project-section > p:not(.duo-website):not(.project-instruments) { text-align: justify; text-align-last: start; hyphens: auto; overflow-wrap: break-word; }
