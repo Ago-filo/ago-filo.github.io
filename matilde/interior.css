@@ -460,5 +460,5 @@ body nav a, body button { font-weight: 400 !important; }
 body strong, body b { font-weight: 700 !important; }
 
 /* Optima: famiglia condivisa, con alternative per dispositivi senza Optima. */
-:root { --font-display: Optima, "Optima Nova", "URW Classico", "Segoe UI", sans-serif; }
-body, body *:not(svg):not(svg *) { font-family: Optima, "Optima Nova", "URW Classico", "Segoe UI", sans-serif !important; }
+:root { --font-display: "URW Classico", Classico, Optima, "Optima Nova", sans-serif; }
+body, body *:not(svg):not(svg *) { font-family: "URW Classico", Classico, Optima, "Optima Nova", sans-serif !important; }
