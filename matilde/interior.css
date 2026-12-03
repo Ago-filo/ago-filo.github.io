@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap");
 /* Hallmark · editoriale · rosa caldo · ritratto a fianco e dittico fotografico. */
 :root {
   --color-peach: #e7c8bf;
@@ -472,3 +472,6 @@ body h1, body h2, body h3, body h4, body h5, body h6 { font-weight: 500 !importa
 /* PT Serif per i titoli, PT Sans per il resto. */
 :root { --font-display: "PT Serif", serif; }
 body h1, body h2, body h3, body h4, body h5, body h6 { font-family: "PT Serif", serif !important; font-weight: 400 !important; -webkit-text-stroke: 0.15px currentColor; }
+
+/* PT Serif su tutto il sito. */
+body, body *:not(svg):not(svg *) { font-family: "PT Serif", Georgia, serif !important; }
