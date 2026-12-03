@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Belleza&display=swap");
 /* Hallmark · editoriale · rosa caldo · ritratto a fianco e dittico fotografico. */
 :root {
   --color-peach: #e7c8bf;
@@ -462,3 +463,8 @@ body strong, body b { font-weight: 700 !important; }
 /* Optima: famiglia condivisa, con alternative per dispositivi senza Optima. */
 :root { --font-display: "URW Classico", Classico, Optima, "Optima Nova", sans-serif; }
 body, body *:not(svg):not(svg *) { font-family: "URW Classico", Classico, Optima, "Optima Nova", sans-serif !important; }
+
+/* Belleza webfont, con titoli leggermente enfatizzati. */
+:root { --font-display: "Belleza", sans-serif; }
+body, body *:not(svg):not(svg *) { font-family: "Belleza", sans-serif !important; }
+body h1, body h2, body h3, body h4, body h5, body h6 { font-weight: 400 !important; -webkit-text-stroke: 0.25px currentColor; }
